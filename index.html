@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef Ait Elfatmi — Machine Learning & AI Student Portfolio</title>
+<meta name="description" content="Portfolio de Youssef Ait Elfatmi, étudiant en Master Machine Learning Avancé & Intelligence Multimédia. Data Science, Machine Learning, Big Data, IoT & TinyML.">
+<meta name="keywords" content="Youssef Ait Elfatmi, Machine Learning, Data Science, Big Data, IoT, TinyML, Portfolio, AI Engineer">
+<meta name="author" content="Youssef Ait Elfatmi">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Youssef Ait Elfatmi — Machine Learning & AI Student Portfolio">
+<meta property="og:description" content="Data Science • Artificial Intelligence • Machine Learning • Big Data • IoT • TinyML">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+
+<!-- Favicon (placeholder — replace assets/icons/favicon.svg with your own) -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (technical/labels) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- ============ SKIP LINK (a11y) ============ -->
+<a href="#home" class="skip-link">Aller au contenu</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">
+      <img src="logo.png" alt="Youssef Ait Elfatmi Logo" class="nav__logo-img">
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+      <a href="#home" class="nav__link active" data-nav>Home</a>
+      <a href="#about" class="nav__link" data-nav>About</a>
+      <a href="#domains" class="nav__link" data-nav>Domains</a>
+      <a href="#skills" class="nav__link" data-nav>Skills</a>
+      <a href="#projects" class="nav__link" data-nav>Projects</a>
+      <a href="#education" class="nav__link" data-nav>Education</a>
+      <a href="#certificates" class="nav__link" data-nav>Certificates</a>
+      <a href="#languages" class="nav__link" data-nav>Languages</a>
+      <a href="#contact" class="nav__link" data-nav>Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Basculer le mode sombre/clair" title="Dark / Light mode">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+
+      <div class="hero__content">
+        <p class="eyebrow"><span class="status-dot"></span>ouvert au stage / PFE / premier poste</p>
+        <h1 class="hero__title">Youssef Ait Elfatmi</h1>
+        <p class="hero__role" id="typedRole"><span id="typedText"></span><span class="cursor">|</span></p>
+        <p class="hero__domains">
+          Data Science • Artificial Intelligence • Machine Learning • Big Data • IoT • TinyML
+        </p>
+        <p class="hero__bio">
+          Étudiant en <strong>Master Machine Learning Avancé &amp; Intelligence Multimédia</strong>
+          à la Faculté des Sciences Dhar El Mahraz. Je conçois des projets qui couvrent toute la
+          chaîne de traitement des données — de la collecte au Machine Learning, au streaming
+          temps réel et à la visualisation — ainsi que des projets IoT / TinyML embarquant l'IA
+          au plus près du terrain.
+        </p>
+
+        <div class="hero__actions">
+          <a href="CV.pdf" class="btn btn--primary" download>
+            <i class="fa-solid fa-download"></i><span>Download CV</span>
+          </a>
+          <a href="#projects" class="btn btn--ghost">
+            <span>View Projects</span><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn--text">
+            Contact Me <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <!-- Circular profile placeholder -->
+        <div class="avatar-ring">
+          <img src="monphoto.jpeg" alt="Youssef Ait Elfatmi" class="avatar-image">
+          <span class="avatar-badge"><i class="fa-solid fa-graduation-cap"></i> M.Sc. Student</span>
+        </div>
+
+        <!-- signature pipeline motif, smaller, behind avatar -->
+        <svg viewBox="0 0 300 300" class="pipeline-mini" aria-hidden="true">
+          <circle class="pm-orbit" cx="150" cy="150" r="140" />
+          <circle class="pm-orbit pm-orbit--dashed" cx="150" cy="150" r="112" />
+          <circle class="pm-node" cx="150" cy="10" r="5" />
+          <circle class="pm-node pm-node--accent" cx="285" cy="150" r="5" />
+          <circle class="pm-node" cx="150" cy="290" r="5" />
+          <circle class="pm-node pm-node--accent" cx="15" cy="150" r="5" />
+        </svg>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-hidden="true">
+      <span>scroll</span><i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about">
+    <div class="section__inner about__inner">
+      <div class="section__head">
+        <h2 class="section__title">En route vers un rôle de Machine Learning Engineer.</h2>
+      </div>
+
+      <div class="about__grid">
+        <div>
+          <p class="about__text">
+            Je suis actuellement <strong>étudiant en Master Machine Learning Avancé et
+            Intelligence Multimédia</strong> à la Faculté des Sciences Dhar El Mahraz. Je suis
+            passionné par la Data Science, l'Intelligence Artificielle, le Machine Learning, le
+            Big Data et les systèmes intelligents.
+            <br><br>
+            J'aime concevoir des projets qui couvrent toute la chaîne de traitement des données,
+            depuis leur collecte jusqu'au Machine Learning, au streaming temps réel et à la
+            visualisation. Je développe également des projets IoT et TinyML permettant
+            d'intégrer l'Intelligence Artificielle dans les systèmes embarqués.
+            <br><br>
+            Je recherche actuellement un <strong>stage, un PFE ou une première opportunité</strong>
+            dans les domaines du Machine Learning, de la Data Science et du Big Data.
+          </p>
+
+          <ul class="about__tags">
+            <li>Étudiant en Master</li>
+            <li>Futur Machine Learning Engineer</li>
+            <li>Futur Data Scientist</li>
+            <li>Futur AI Engineer</li>
+            <li>Passionné par les projets concrets</li>
+          </ul>
+        </div>
+
+        <div class="about__stats">
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="11">0</span>
+            <span class="stat-card__label">Projets réalisés</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="10">0</span>
+            <span class="stat-card__label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="3">0</span>
+            <span class="stat-card__label">Langues parlées</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DOMAINS ============ -->
+  <section class="domains section" id="domains">
+    <div class="section__inner">
+      <div class="section__head">
+        <h2 class="section__title">Domaines d'intérêt</h2>
+      </div>
+
+      <div class="domains__grid">
+        <div class="domain-card"><i class="fa-solid fa-brain"></i><span>Machine Learning</span></div>
+        <div class="domain-card"><i class="fa-solid fa-layer-group"></i><span>Deep Learning</span></div>
+        <div class="domain-card"><i class="fa-solid fa-robot"></i><span>Artificial Intelligence</span></div>
+        <div class="domain-card"><i class="fa-solid fa-chart-line"></i><span>Data Science</span></div>
+        <div class="domain-card"><i class="fa-solid fa-diagram-project"></i><span>Big Data</span></div>
+        <div class="domain-card"><i class="fa-solid fa-database"></i><span>Data Engineering</span></div>
+        <div class="domain-card"><i class="fa-solid fa-eye"></i><span>Computer Vision</span></div>
+        <div class="domain-card"><i class="fa-solid fa-comments"></i><span>NLP</span></div>
+        <div class="domain-card"><i class="fa-solid fa-microchip"></i><span>IoT</span></div>
+        <div class="domain-card"><i class="fa-solid fa-chart-pie"></i><span>Power BI</span></div>
+        <div class="domain-card"><i class="fa-solid fa-globe"></i><span>Web Development</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills section" id="skills">
+    <div class="section__inner">
+      <div class="section__head">
+        <h2 class="section__title">Compétences techniques</h2>
+      </div>
+
+      <div class="skills__grid">
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-code"></i><h3>Langages</h3></div>
+          <div class="skill-card__tags">
+            <span>Python</span><span>JavaScript</span><span>SQL</span><span>HTML5</span><span>CSS3</span><span>C++</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-chart-line"></i><h3>Machine Learning</h3></div>
+          <div class="skill-card__tags">
+            <span>Scikit-learn</span><span>Regression</span><span>Classification</span><span>SVM</span>
+            <span>Decision Trees</span><span>Random Forest</span><span>Gradient Boosting</span>
+            <span>Feature Engineering</span><span>Model Evaluation</span><span>Genetic Algorithms</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-brain"></i><h3>Deep Learning</h3></div>
+          <div class="skill-card__tags">
+            <span>TensorFlow</span><span>Keras</span><span>CNN</span><span>Backpropagation</span>
+            <span>Computer Vision</span><span>NLP</span><span>Sentiment Analysis</span><span>MLP</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-diagram-project"></i><h3>Big Data</h3></div>
+          <div class="skill-card__tags">
+            <span>Apache Kafka</span><span>Apache Spark</span><span>Structured Streaming</span>
+            <span>Real-Time Processing</span><span>Distributed Systems</span><span>Elasticsearch</span><span>Kibana</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-database"></i><h3>Databases</h3></div>
+          <div class="skill-card__tags">
+            <span>SQL</span><span>Cassandra</span>neo4j<span>mongodb</span><span>Supabase</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-toolbox"></i><h3>DevOps</h3></div>
+          <div class="skill-card__tags">
+            <span>Docker</span><span>Docker Compose</span><span>Git</span><span>GitHub</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-chart-pie"></i><h3>Data Visualization</h3></div>
+          <div class="skill-card__tags">
+            <span>Power BI</span><span>DAX</span><span>Dashboards</span><span>KPI</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__head"><i class="fa-solid fa-microchip"></i><h3>IoT</h3></div>
+          <div class="skill-card__tags">
+            <span>ESP32-CAM</span><span>MQ2</span><span>DHT22</span><span>Edge Impulse</span>
+            <span>TinyML</span><span>Edge AI</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="projects section" id="projects">
+    <div class="section__inner">
+      <div class="section__head">
+        <h2 class="section__title">Projets</h2>
+      </div>
+
+      <!-- Project Filters -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+        <button class="filter-btn" data-filter="deep-learning">Deep Learning</button>
+        <button class="filter-btn" data-filter="data-science">Data Science</button>
+        <button class="filter-btn" data-filter="big-data">Big Data</button>
+        <button class="filter-btn" data-filter="data-engineering">Data Engineering</button>
+        <button class="filter-btn" data-filter="data-analytics">Data Analytics</button>
+        <button class="filter-btn" data-filter="iot-tinyml">IoT & TinyML</button>
+        <button class="filter-btn" data-filter="web-development">Web Development</button>
+        <button class="filter-btn" data-filter="optimization">Optimization</button>
+        <button class="filter-btn" data-filter="databases">Databases</button>
+      </div>
+
+      <div class="projects__grid">
+
+        <!-- Project 1: Bluesky Analytics -->
+        <article class="project-card" data-category="big-data data-engineering data-analytics">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-water"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">01</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="icon-link" data-placeholder title="Lien démo à ajouter"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <button class="icon-link view-details-btn" data-project="bluesky-analytics" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Bluesky Analytics</h3>
+            <p class="project-card__flow">Bluesky → Python Producer → Apache Kafka → Apache Spark → Analytics</p>
+            <p class="project-card__desc">
+              Pipeline Big Data collectant des publications Bluesky en temps réel et les traitant
+              avec Spark Structured Streaming : hashtags, word count, analyse de sentiment.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Kafka</span><span>Spark</span><span>Docker</span>
+              <span>Cassandra</span><span>Elasticsearch</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Big Data · Streaming · NLP</div>
+          </div>
+        </article>
+
+        <!-- Project 2: Phishing Detection -->
+        <article class="project-card" data-category="machine-learning">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">02</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="phishing-detection" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Détection de sites Phishing</h3>
+            <p class="project-card__flow">Dataset → Feature Engineering → Modèles → Évaluation</p>
+            <p class="project-card__desc">
+              Classification supervisée avec Scikit-learn pour distinguer sites légitimes et
+              sites de phishing à partir de leurs caractéristiques.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Scikit-learn</span><span>Random Forest</span><span>Decision Tree</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> ML supervisé · Classification</div>
+          </div>
+        </article>
+
+        <!-- Project 3: Fire Detection TinyML -->
+        <article class="project-card" data-category="iot-tinyml computer-vision">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-fire"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">03</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="fire-detection" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Détection d'incendie — TinyML</h3>
+            <p class="project-card__flow">ESP32-CAM + DHT22/MQ2 → Modèle Edge Impulse → Alerte</p>
+            <p class="project-card__desc">
+              Système embarqué combinant Computer Vision (ESP32-CAM + Edge Impulse) et capteurs
+              de température/gaz pour détecter automatiquement un risque d'incendie.
+            </p>
+            <div class="project-card__tags">
+              <span>ESP32-CAM</span><span>Edge Impulse</span><span>TinyML</span><span>IoT</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Edge AI · Computer Vision · IoT</div>
+          </div>
+        </article>
+
+        <!-- Project 4: Academic Performance Prediction -->
+        <article class="project-card" data-category="machine-learning">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">04</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="academic-prediction" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Prédiction des résultats académiques</h3>
+            <p class="project-card__flow">Variables étudiantes → Modèles de régression → MSE / RMSE / R²</p>
+            <p class="project-card__desc">
+              Prédiction des résultats académiques à partir de plusieurs variables, en comparant
+              Linear Regression, Random Forest Regressor et Gradient Boosting Regressor.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Regression</span><span>Scikit-learn</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Régression · Model Evaluation</div>
+          </div>
+        </article>
+
+        <!-- Project 5: IMKLI -->
+        <article class="project-card" data-category="web-development">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-utensils"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">05</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien démo à ajouter"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <button class="icon-link view-details-btn" data-project="imkli" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">IMKLI — Plateforme de commande de repas</h3>
+            <p class="project-card__flow">Interface client → Supabase → Interface admin → WhatsApp</p>
+            <p class="project-card__desc">
+              Plateforme web de commande de repas avec disponibilité selon les jours, interface
+              d'administration et confirmation de commande via WhatsApp.
+            </p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Web Development · UX/UI</div>
+          </div>
+        </article>
+
+        <!-- Project 6: CIFAR-10 CNN -->
+        <article class="project-card" data-category="deep-learning computer-vision">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-image"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">06</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="cifar-10" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">CIFAR-10 Image Classification — CNN</h3>
+            <p class="project-card__flow">CIFAR-10 Dataset → Preprocessing → CNN → Training → Evaluation</p>
+            <p class="project-card__desc">
+              Projet de classification d'images utilisant un réseau de neurones convolutif (CNN) entraîné
+              sur le dataset CIFAR-10 avec TensorFlow et Keras.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>TensorFlow</span><span>Keras</span><span>CNN</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Deep Learning · Computer Vision</div>
+          </div>
+        </article>
+
+        <!-- Project 7: MLP Neural Networks -->
+        <article class="project-card" data-category="machine-learning deep-learning">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-network-wired"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">07</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="mlp" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">MLP / Artificial Neural Networks</h3>
+            <p class="project-card__flow">Input → Hidden Layers → Activation → Output → Backpropagation</p>
+            <p class="project-card__desc">
+              Étude et implémentation des concepts fondamentaux des réseaux de neurones : propagation avant,
+              rétropropagation, fonctions d'activation (Sigmoid, ReLU) et normalisation.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>MLP</span><span>Backpropagation</span><span>Sigmoid</span><span>ReLU</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Machine Learning · Deep Learning</div>
+          </div>
+        </article>
+
+        <!-- Project 8: SVM -->
+        <article class="project-card" data-category="machine-learning">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-vector-square"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">08</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="svm" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Support Vector Machine — SVM</h3>
+            <p class="project-card__flow">Data → Kernel → Hyperplane → Margin → Classification</p>
+            <p class="project-card__desc">
+              Projet académique sur la compréhension mathématique et algorithmique des SVM : optimisation
+              quadratique, Lagrangien, conditions KKT et fonctions noyau.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>SVM</span><span>Classification</span><span>Kernel</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Machine Learning · Classification</div>
+          </div>
+        </article>
+
+        <!-- Project 9: Linear Regression -->
+        <article class="project-card" data-category="machine-learning data-science">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-chart-line"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">09</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="linear-regression" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Linear Regression & Least Squares</h3>
+            <p class="project-card__flow">Data → Least Squares → Model → MSE/RMSE/R² → Evaluation</p>
+            <p class="project-card__desc">
+              Projet académique sur la régression linéaire et l'estimation des paramètres par la méthode
+              des moindres carrés avec évaluation des performances (MSE, RMSE, SSE, SST, R²).
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Linear Regression</span><span>Least Squares</span><span>MSE</span><span>R²</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Machine Learning · Regression</div>
+          </div>
+        </article>
+
+        <!-- Project 10: Twitter/X Streaming -->
+        <article class="project-card" data-category="big-data data-engineering data-analytics">
+          <div class="project-card__cover" data-project-icon><i class="fa-brands fa-x-twitter"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">10</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien GitHub à ajouter"><i class="fa-brands fa-github"></i></a>
+                <button class="icon-link view-details-btn" data-project="twitter-streaming" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Twitter / X Streaming Analytics</h3>
+            <p class="project-card__flow">Source → Producer → Kafka → Spark Streaming → Cassandra/Elasticsearch → Kibana</p>
+            <p class="project-card__desc">
+              Projet de traitement et d'analyse de données en streaming temps réel basé sur une
+              architecture Big Data avec Apache Kafka, Spark Structured Streaming et visualisation.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Kafka</span><span>Spark</span><span>Docker</span>
+              <span>Cassandra</span><span>Elasticsearch</span><span>Kibana</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Big Data · Streaming · Real-Time</div>
+          </div>
+        </article>
+
+        <!-- Project 12: Power BI -->
+        <article class="project-card" data-category="data-analytics">
+          <div class="project-card__cover" data-project-icon><i class="fa-solid fa-chart-pie"></i></div>
+          <div class="project-card__body">
+            <div class="project-card__top">
+              <span class="project-card__index">11</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" data-placeholder title="Lien démo à ajouter"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <button class="icon-link view-details-btn" data-project="power-bi" title="View Details"><i class="fa-solid fa-circle-info"></i></button>
+              </div>
+            </div>
+            <h3 class="project-card__title">Power BI Data Analytics</h3>
+            <p class="project-card__flow">Data Sources → Power Query → Data Model → DAX → Dashboards</p>
+            <p class="project-card__desc">
+              Projet de Data Analytics utilisant Power BI pour transformer et visualiser des données
+              à travers des dashboards interactifs et des indicateurs de performance (KPI).
+            </p>
+            <div class="project-card__tags">
+              <span>Power BI</span><span>DAX</span><span>Data Visualization</span><span>Dashboards</span><span>KPI</span>
+            </div>
+            <div class="project-card__skills"><i class="fa-solid fa-layer-group"></i> Data Analytics · Business Intelligence</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="timeline-section section" id="education">
+    <div class="section__inner">
+      <div class="section__head">
+        <h2 class="section__title">Formation</h2>
+       
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">[2022 — 2025]</span>
+            <h3>Licence Fondamentale — Sciences Mathématiques, Informatique et Applications</h3>
+            <p>Faculté polydisciplinaire d'ouarzazate</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__dot timeline__dot--active"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">[2025 — EN COURS]</span>
+            <h3>Master — Machine Learning Avancé et Intelligence Multimédia</h3>
+            <p>Faculté des Sciences Dhar El Mahraz</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 
+  ============ CERTIFICATIONS ============
+  <section class="certificates section" id="certificates">
+    <div class="section__inner">
+      <div class="section__head">
+        <p class="eyebrow">// certifications</p>
+        <h2 class="section__title">Certifications</h2>
+        <p class="section__note"><i class="fa-solid fa-circle-info"></i> Placeholders — remplacez par vos certifications réelles.</p>
+      </div>
+
+      <div class="cert__grid">
+        <div class="cert-card">
+          <i class="fa-solid fa-certificate"></i>
+          <h3>[Nom de la certification]</h3>
+          <p>[Organisme émetteur] · [Année]</p>
+        </div>
+        <div class="cert-card">
+          <i class="fa-solid fa-certificate"></i>
+          <h3>[Nom de la certification]</h3>
+          <p>[Organisme émetteur] · [Année]</p>
+        </div>
+        <div class="cert-card">
+          <i class="fa-solid fa-certificate"></i>
+          <h3>[Nom de la certification]</h3>
+          <p>[Organisme émetteur] · [Année]</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ============ LANGUAGES ============ -->
+  <section class="languages section" id="languages">
+    <div class="section__inner">
+      <div class="section__head">
+        
+        <h2 class="section__title">Langues</h2>
+      </div>
+
+      <div class="lang__list">
+        <div class="lang-row">
+          <span class="lang-row__name">Arabe</span>
+          <div class="lang-row__bar"><div class="lang-row__fill" data-level="100"></div></div>
+          <span class="lang-row__level">Langue maternelle</span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-row__name">Français</span>
+          <div class="lang-row__bar"><div class="lang-row__fill" data-level="85"></div></div>
+          <span class="lang-row__level">Bon niveau</span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-row__name">Anglais</span>
+          <div class="lang-row__bar"><div class="lang-row__fill" data-level="75"></div></div>
+          <span class="lang-row__level">Niveau intermédiaire</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact">
+    <div class="section__inner contact__inner">
+      <div class="section__head">
+       
+        <h2 class="section__title">Travaillons ensemble.</h2>
+        <p class="section__note">Ouvert aux opportunités de stage, PFE ou premier poste en Data / AI / Big Data.</p>
+      </div>
+
+      <div class="contact__grid">
+        <form class="contact__form" id="contactForm" action="https://formsubmit.co/aitelfatmi.youssef1@gmail.com" method="POST">
+          <div class="form-row">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="vous@exemple.com">
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">
+            <span>Envoyer le message</span><i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+
+        <div class="contact__info">
+          <a href="mailto:aitelfatmi.youssef1@gmail.com" class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div><span class="contact-card__label">Email</span><span class="contact-card__value">aitelfatmi.youssef1@gmail.com</span></div>
+          </a>
+          <a href="tel:+212646893790" class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <div><span class="contact-card__label">Téléphone</span><span class="contact-card__value">0646893790</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/youssef-ait-elfatmi" target="_blank" rel="noopener" class="contact-card">
+            <i class="fa-brands fa-linkedin"></i>
+            <div><span class="contact-card__label">LinkedIn</span><span class="contact-card__value">https://www.linkedin.com/in/youssef-ait-elfatmi</span></div>
+          </a>
+          <a href="https://github.com/You49ssef/" target="_blank" rel="noopener" class="contact-card">
+            <i class="fa-brands fa-github"></i>
+            <div><span class="contact-card__label">GitHub</span><span class="contact-card__value">https://github.com/You49ssef/</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section__inner footer__inner">
+    <p>Youssef Ait Elfatmi</p>
+    <div class="footer__socials">
+      <a href="https://github.com/You49ssef/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/youssef-ait-elfatmi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:aitelfatmi.youssef1@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ============ PROJECT MODALS ============ -->
+<div id="projectModal" class="project-modal">
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-header">
+      <h2 class="modal-title" id="modalTitle">Project Title</h2>
+      <div class="modal-category" id="modalCategory">Category</div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section">
+        <h3>Description</h3>
+        <p id="modalDescription">Project description goes here.</p>
+      </div>
+      <div class="modal-section">
+        <h3>Architecture / Flow</h3>
+        <p id="modalFlow">Architecture flow goes here.</p>
+      </div>
+      <div class="modal-section">
+        <h3>Technologies</h3>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+      <div class="modal-section">
+        <h3>Compétences</h3>
+        <p id="modalSkills">Skills go here.</p>
+      </div>
+      <div class="modal-links" id="modalLinks">
+        <a href="#" class="btn btn--primary" id="modalGithub" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="#" class="btn btn--primary" id="modalDemo" target="_blank" rel="noopener">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
