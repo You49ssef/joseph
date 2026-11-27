@@ -93,10 +93,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!el) return;
 
     const phrases = [
-      "Master's Student in Advanced Machine Learning & Multimedia Intelligence",
-      'Future Machine Learning Engineer',
-      'Future Data Scientist',
-      'Future AI Engineer'
+      'Machine Learning Engineer',
+      'AI Engineer',
+      'Data Scientist',
+      'Data Engineer'
     ];
 
     let phraseIndex = 0, charIndex = 0, deleting = false;
@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
   (function scrollReveal() {
     const targets = document.querySelectorAll(
       '.section__head, .stat-card, .domain-card, .skill-card, .project-card, ' +
-      '.timeline__item, .cert-card, .lang-row, .contact__form, .contact-card'
+      '.timeline__item, .cert-card, .lang-row, .contact__form, .contact-card, .comp-card'
     );
     targets.forEach(el => el.classList.add('reveal'));
 
@@ -259,8 +259,8 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Bluesky → Python Producer → Apache Kafka → Apache Spark → Analytics',
         tags: ['Python', 'Kafka', 'Spark', 'Docker', 'Cassandra', 'Elasticsearch'],
         skills: 'Big Data · Streaming · NLP',
-        github: '#',
-        demo: '#'
+        github: null,
+        demo: null
       },
       'phishing-detection': {
         title: 'Détection de sites Phishing',
@@ -269,17 +269,7 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Dataset → Feature Engineering → Modèles → Évaluation',
         tags: ['Python', 'Scikit-learn', 'Random Forest', 'Decision Tree'],
         skills: 'ML supervisé · Classification',
-        github: '#',
-        demo: null
-      },
-      'fire-detection': {
-        title: 'Détection d\'incendie — TinyML',
-        category: 'IoT & TinyML · Computer Vision',
-        description: 'Système embarqué combinant Computer Vision (ESP32-CAM + Edge Impulse) et capteurs de température/gaz pour détecter automatiquement un risque d\'incendie.',
-        flow: 'ESP32-CAM + DHT22/MQ2 → Modèle Edge Impulse → Alerte',
-        tags: ['ESP32-CAM', 'Edge Impulse', 'TinyML', 'IoT'],
-        skills: 'Edge AI · Computer Vision · IoT',
-        github: '#',
+        github: null,
         demo: null
       },
       'academic-prediction': {
@@ -289,18 +279,8 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Variables étudiantes → Modèles de régression → MSE / RMSE / R²',
         tags: ['Python', 'Regression', 'Scikit-learn'],
         skills: 'Régression · Model Evaluation',
-        github: '#',
-        demo: null
-      },
-      'imkli': {
-        title: 'IMKLI — Plateforme de commande de repas',
-        category: 'Web Development',
-        description: 'Plateforme web de commande de repas avec disponibilité selon les jours, interface d\'administration et confirmation de commande via WhatsApp.',
-        flow: 'Interface client → Supabase → Interface admin → WhatsApp',
-        tags: ['HTML', 'CSS', 'JavaScript', 'Supabase'],
-        skills: 'Web Development · UX/UI',
         github: null,
-        demo: '#'
+        demo: null
       },
       'cifar-10': {
         title: 'CIFAR-10 Image Classification — CNN',
@@ -309,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'CIFAR-10 Dataset → Preprocessing → CNN → Training → Evaluation',
         tags: ['Python', 'TensorFlow', 'Keras', 'CNN'],
         skills: 'Deep Learning · Computer Vision',
-        github: '#',
+        github: null,
         demo: null
       },
       'mlp': {
@@ -319,7 +299,7 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Input → Hidden Layers → Activation → Output → Backpropagation',
         tags: ['Python', 'MLP', 'Backpropagation', 'Sigmoid', 'ReLU'],
         skills: 'Machine Learning · Deep Learning',
-        github: '#',
+        github: null,
         demo: null
       },
       'svm': {
@@ -329,17 +309,17 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Data → Kernel → Hyperplane → Margin → Classification',
         tags: ['Python', 'SVM', 'Classification', 'Kernel'],
         skills: 'Machine Learning · Classification',
-        github: '#',
+        github: null,
         demo: null
       },
       'linear-regression': {
         title: 'Linear Regression & Least Squares',
-        category: 'Machine Learning · Data Science',
+        category: 'Machine Learning',
         description: 'Projet académique sur la régression linéaire et l\'estimation des paramètres par la méthode des moindres carrés avec évaluation des performances (MSE, RMSE, SSE, SST, R²).',
         flow: 'Data → Least Squares → Model → MSE/RMSE/R² → Evaluation',
         tags: ['Python', 'Linear Regression', 'Least Squares', 'MSE', 'R²'],
         skills: 'Machine Learning · Regression',
-        github: '#',
+        github: null,
         demo: null
       },
       'twitter-streaming': {
@@ -349,7 +329,7 @@ document.addEventListener('DOMContentLoaded', () => {
         flow: 'Source → Producer → Kafka → Spark Streaming → Cassandra/Elasticsearch → Kibana',
         tags: ['Python', 'Kafka', 'Spark', 'Docker', 'Cassandra', 'Elasticsearch', 'Kibana'],
         skills: 'Big Data · Streaming · Real-Time',
-        github: '#',
+        github: null,
         demo: null
       },
       'power-bi': {
@@ -360,7 +340,91 @@ document.addEventListener('DOMContentLoaded', () => {
         tags: ['Power BI', 'DAX', 'Data Visualization', 'Dashboards', 'KPI'],
         skills: 'Data Analytics · Business Intelligence',
         github: null,
-        demo: '#'
+        demo: null
+      },
+      'hand-gesture-recognition': {
+        title: 'Hand Gesture Recognition & Tracking',
+        category: 'Computer Vision · Artificial Intelligence',
+        description: 'Système de détection et de suivi des mains en temps réel à travers une webcam, avec identification des landmarks et interaction en direct.',
+        flow: 'Webcam → MediaPipe Hands → Détection des landmarks → Suivi des mouvements → Interface Flask',
+        features: [
+          'Détection des mains en temps réel',
+          'Identification des landmarks de la main',
+          'Suivi des mouvements de la main',
+          'Interaction en temps réel via une interface web Flask'
+        ],
+        tags: ['Python', 'OpenCV', 'MediaPipe Hands', 'Flask'],
+        skills: 'Computer Vision · Real-Time Processing · HCI',
+        github: null,
+        demo: null
+      },
+      'handgesture3d-swiper': {
+        title: 'HandGesture3DSwiper',
+        category: 'Computer Vision · HCI · Web Development',
+        description: 'Application permettant de contrôler un carrousel 3D avec des gestes de la main, sans contact physique, grâce à une communication entre le moteur Python et l\'interface web.',
+        flow: 'Webcam → MediaPipe Hands → Reconnaissance des gestes → API Python/Flask → Carrousel 3D (JavaScript)',
+        features: [
+          'Reconnaissance des gestes de la main',
+          'Détection des mouvements de la main',
+          'Communication entre le moteur Python et l\'interface web',
+          'Navigation dans un carrousel 3D sans contact'
+        ],
+        tags: ['Python', 'OpenCV', 'MediaPipe Hands', 'Flask', 'JavaScript'],
+        skills: 'Computer Vision · Human-Computer Interaction · Web Development',
+        github: null,
+        demo: null
+      },
+      'job-search-engine': {
+        title: 'Intelligent Job Search Engine',
+        category: 'AI · Data Engineering · NLP',
+        description: 'Moteur intelligent de recherche d\'offres d\'emploi combinant scraping automatisé, nettoyage des données, génération d\'embeddings et recherche sémantique par similarité vectorielle — la recherche se fait par signification et non uniquement par mots-clés.',
+        flow: 'Selenium Scraper → Nettoyage/Structuration → PostgreSQL + pgvector → Sentence Transformers → FastAPI → Recherche sémantique',
+        features: [
+          'Collecte automatisée des offres d\'emploi (Selenium)',
+          'Nettoyage et structuration des données',
+          'Génération d\'embeddings avec Sentence Transformers',
+          'Recherche sémantique basée sur la similarité vectorielle (pgvector)',
+          'API de recherche exposée avec FastAPI'
+        ],
+        tags: ['Python', 'Selenium', 'Sentence Transformers', 'PostgreSQL', 'pgvector', 'FastAPI'],
+        skills: 'NLP · Semantic Search · Data Engineering · Vector Databases',
+        github: null,
+        demo: null
+      },
+      'otto-recommender': {
+        title: 'OTTO Recommender System',
+        category: 'Deep Learning · Recommendation Systems',
+        description: 'Système de recommandation de produits basé sur les données comportementales des utilisateurs, avec analyse des séquences d\'achats et modélisation séquentielle LSTM.',
+        flow: 'Dataset OTTO → Préparation des sessions → Modèle LSTM → Prédiction du prochain item → Évaluation',
+        features: [
+          'Analyse des séquences de comportement utilisateur',
+          'Préparation des données utilisateurs et produits',
+          'Modélisation séquentielle avec LSTM',
+          'Étude d\'une architecture hybride pour améliorer les recommandations',
+          'Évaluation des performances du modèle'
+        ],
+        tags: ['Python', 'LSTM', 'Deep Learning', 'Recommendation Systems'],
+        skills: 'Deep Learning · Recommender Systems · Sequence Modeling',
+        github: null,
+        demo: null
+      },
+      'mm-ctr-competition': {
+        title: 'WWW 2025 MM-CTR Competition',
+        category: 'Multimodal AI · Deep Learning',
+        description: 'Participation à une compétition de prédiction du CTR (Click-Through Rate) dans un contexte de recommandation multimodale : analyse des modalités disponibles, conception d\'une architecture hybride et optimisation des performances.',
+        flow: 'Dataset multimodal → Analyse/Feature Prep → Architecture hybride → Prédiction CTR → Évaluation',
+        features: [
+          'Analyse du dataset multimodal',
+          'Préparation des données',
+          'Exploration des modalités disponibles',
+          'Conception d\'une architecture hybride',
+          'Expérimentation et optimisation des performances',
+          'Évaluation des prédictions'
+        ],
+        tags: ['Python', 'Kaggle', 'Deep Learning', 'Multimodal AI'],
+        skills: 'Multimodal AI · CTR Prediction · Deep Learning',
+        github: null,
+        demo: null
       }
     };
 
@@ -380,6 +444,21 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('modalDescription').textContent = project.description;
         document.getElementById('modalFlow').textContent = project.flow;
         document.getElementById('modalSkills').textContent = project.skills;
+
+        // Populate features (optional)
+        const featuresSection = document.getElementById('modalFeaturesSection');
+        const featuresList = document.getElementById('modalFeatures');
+        if (project.features && project.features.length) {
+          featuresList.innerHTML = '';
+          project.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.textContent = feature;
+            featuresList.appendChild(li);
+          });
+          featuresSection.hidden = false;
+        } else {
+          featuresSection.hidden = true;
+        }
 
         // Populate tags
         const tagsContainer = document.getElementById('modalTags');
@@ -409,6 +488,9 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
           demoBtn.style.display = 'none';
         }
+
+        document.getElementById('modalLinks').style.display =
+          (project.github || project.demo) ? 'flex' : 'none';
 
         // Show modal
         modal.classList.add('active');
