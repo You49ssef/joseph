@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       // FormSubmit handles the submission, so we don't prevent default
       // Just show a loading message
-      status.textContent = 'Envoi du message en cours...';
+      status.textContent = 'Sending your message...';
       status.style.color = 'var(--accent)';
     });
   })();
@@ -255,7 +255,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'bluesky-analytics': {
         title: 'Bluesky Analytics',
         category: 'Big Data · Data Engineering · Data Analytics',
-        description: 'Pipeline Big Data collectant des publications Bluesky en temps réel et les traitant avec Spark Structured Streaming : hashtags, word count, analyse de sentiment.',
+        description: 'Big Data pipeline collecting Bluesky posts in real time and processing them with Spark Structured Streaming: hashtags, word count, sentiment analysis.',
         flow: 'Bluesky → Python Producer → Apache Kafka → Apache Spark → Analytics',
         tags: ['Python', 'Kafka', 'Spark', 'Docker', 'Cassandra', 'Elasticsearch'],
         skills: 'Big Data · Streaming · NLP',
@@ -263,29 +263,29 @@ document.addEventListener('DOMContentLoaded', () => {
         demo: null
       },
       'phishing-detection': {
-        title: 'Détection de sites Phishing',
+        title: 'Phishing Website Detection',
         category: 'Machine Learning',
-        description: 'Classification supervisée avec Scikit-learn pour distinguer sites légitimes et sites de phishing à partir de leurs caractéristiques.',
-        flow: 'Dataset → Feature Engineering → Modèles → Évaluation',
+        description: 'Supervised classification with Scikit-learn to distinguish legitimate websites from phishing sites based on their features.',
+        flow: 'Dataset → Feature Engineering → Models → Evaluation',
         tags: ['Python', 'Scikit-learn', 'Random Forest', 'Decision Tree'],
-        skills: 'ML supervisé · Classification',
+        skills: 'Supervised ML · Classification',
         github: null,
         demo: null
       },
       'academic-prediction': {
-        title: 'Prédiction des résultats académiques',
+        title: 'Academic Performance Prediction',
         category: 'Machine Learning',
-        description: 'Prédiction des résultats académiques à partir de plusieurs variables, en comparant Linear Regression, Random Forest Regressor et Gradient Boosting Regressor.',
-        flow: 'Variables étudiantes → Modèles de régression → MSE / RMSE / R²',
+        description: 'Prediction of academic results from multiple variables, comparing Linear Regression, Random Forest Regressor and Gradient Boosting Regressor.',
+        flow: 'Student variables → Regression models → MSE / RMSE / R²',
         tags: ['Python', 'Regression', 'Scikit-learn'],
-        skills: 'Régression · Model Evaluation',
+        skills: 'Regression · Model Evaluation',
         github: null,
         demo: null
       },
       'cifar-10': {
         title: 'CIFAR-10 Image Classification — CNN',
         category: 'Deep Learning · Computer Vision',
-        description: 'Projet de classification d\'images utilisant un réseau de neurones convolutif (CNN) entraîné sur le dataset CIFAR-10 avec TensorFlow et Keras.',
+        description: 'Image classification project using a Convolutional Neural Network (CNN) trained on the CIFAR-10 dataset with TensorFlow and Keras.',
         flow: 'CIFAR-10 Dataset → Preprocessing → CNN → Training → Evaluation',
         tags: ['Python', 'TensorFlow', 'Keras', 'CNN'],
         skills: 'Deep Learning · Computer Vision',
@@ -295,7 +295,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'mlp': {
         title: 'MLP / Artificial Neural Networks',
         category: 'Machine Learning · Deep Learning',
-        description: 'Étude et implémentation des concepts fondamentaux des réseaux de neurones : propagation avant, rétropropagation, fonctions d\'activation (Sigmoid, ReLU) et normalisation.',
+        description: 'Study and implementation of fundamental neural network concepts: forward propagation, backpropagation, activation functions (Sigmoid, ReLU) and normalization.',
         flow: 'Input → Hidden Layers → Activation → Output → Backpropagation',
         tags: ['Python', 'MLP', 'Backpropagation', 'Sigmoid', 'ReLU'],
         skills: 'Machine Learning · Deep Learning',
@@ -305,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'svm': {
         title: 'Support Vector Machine — SVM',
         category: 'Machine Learning',
-        description: 'Projet académique sur la compréhension mathématique et algorithmique des SVM : optimisation quadratique, Lagrangien, conditions KKT et fonctions noyau.',
+        description: 'Academic project on the mathematical and algorithmic understanding of SVMs: quadratic optimization, Lagrangian, KKT conditions and kernel functions.',
         flow: 'Data → Kernel → Hyperplane → Margin → Classification',
         tags: ['Python', 'SVM', 'Classification', 'Kernel'],
         skills: 'Machine Learning · Classification',
@@ -315,7 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'linear-regression': {
         title: 'Linear Regression & Least Squares',
         category: 'Machine Learning',
-        description: 'Projet académique sur la régression linéaire et l\'estimation des paramètres par la méthode des moindres carrés avec évaluation des performances (MSE, RMSE, SSE, SST, R²).',
+        description: 'Academic project on linear regression and parameter estimation using the least squares method with performance evaluation (MSE, RMSE, SSE, SST, R²).',
         flow: 'Data → Least Squares → Model → MSE/RMSE/R² → Evaluation',
         tags: ['Python', 'Linear Regression', 'Least Squares', 'MSE', 'R²'],
         skills: 'Machine Learning · Regression',
@@ -325,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'twitter-streaming': {
         title: 'Twitter / X Streaming Analytics',
         category: 'Big Data · Data Engineering · Data Analytics',
-        description: 'Projet de traitement et d\'analyse de données en streaming temps réel basé sur une architecture Big Data avec Apache Kafka, Spark Structured Streaming et visualisation.',
+        description: 'Real-time data processing and analytics project based on a Big Data architecture with Apache Kafka, Spark Structured Streaming and visualization.',
         flow: 'Source → Producer → Kafka → Spark Streaming → Cassandra/Elasticsearch → Kibana',
         tags: ['Python', 'Kafka', 'Spark', 'Docker', 'Cassandra', 'Elasticsearch', 'Kibana'],
         skills: 'Big Data · Streaming · Real-Time',
@@ -335,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'power-bi': {
         title: 'Power BI Data Analytics',
         category: 'Data Analytics',
-        description: 'Projet de Data Analytics utilisant Power BI pour transformer et visualiser des données à travers des dashboards interactifs et des indicateurs de performance (KPI).',
+        description: 'Data Analytics project using Power BI to transform and visualize data through interactive dashboards and key performance indicators (KPIs).',
         flow: 'Data Sources → Power Query → Data Model → DAX → Dashboards',
         tags: ['Power BI', 'DAX', 'Data Visualization', 'Dashboards', 'KPI'],
         skills: 'Data Analytics · Business Intelligence',
@@ -345,13 +345,13 @@ document.addEventListener('DOMContentLoaded', () => {
       'hand-gesture-recognition': {
         title: 'Hand Gesture Recognition & Tracking',
         category: 'Computer Vision · Artificial Intelligence',
-        description: 'Système de détection et de suivi des mains en temps réel à travers une webcam, avec identification des landmarks et interaction en direct.',
-        flow: 'Webcam → MediaPipe Hands → Détection des landmarks → Suivi des mouvements → Interface Flask',
+        description: 'Real-time hand detection and tracking system via webcam, with landmark identification and live interaction.',
+        flow: 'Webcam → MediaPipe Hands → Landmark detection → Motion tracking → Flask interface',
         features: [
-          'Détection des mains en temps réel',
-          'Identification des landmarks de la main',
-          'Suivi des mouvements de la main',
-          'Interaction en temps réel via une interface web Flask'
+          'Real-time hand detection',
+          'Hand landmark identification',
+          'Hand motion tracking',
+          'Real-time interaction via a Flask web interface'
         ],
         tags: ['Python', 'OpenCV', 'MediaPipe Hands', 'Flask'],
         skills: 'Computer Vision · Real-Time Processing · HCI',
@@ -361,13 +361,13 @@ document.addEventListener('DOMContentLoaded', () => {
       'handgesture3d-swiper': {
         title: 'HandGesture3DSwiper',
         category: 'Computer Vision · HCI · Web Development',
-        description: 'Application permettant de contrôler un carrousel 3D avec des gestes de la main, sans contact physique, grâce à une communication entre le moteur Python et l\'interface web.',
-        flow: 'Webcam → MediaPipe Hands → Reconnaissance des gestes → API Python/Flask → Carrousel 3D (JavaScript)',
+        description: 'Application allowing a 3D carousel to be controlled with hand gestures, contact-free, thanks to communication between the Python engine and the web interface.',
+        flow: 'Webcam → MediaPipe Hands → Gesture recognition → Python/Flask API → 3D Carousel (JavaScript)',
         features: [
-          'Reconnaissance des gestes de la main',
-          'Détection des mouvements de la main',
-          'Communication entre le moteur Python et l\'interface web',
-          'Navigation dans un carrousel 3D sans contact'
+          'Hand gesture recognition',
+          'Hand motion detection',
+          'Communication between the Python engine and the web interface',
+          'Contact-free navigation in a 3D carousel'
         ],
         tags: ['Python', 'OpenCV', 'MediaPipe Hands', 'Flask', 'JavaScript'],
         skills: 'Computer Vision · Human-Computer Interaction · Web Development',
@@ -377,14 +377,14 @@ document.addEventListener('DOMContentLoaded', () => {
       'job-search-engine': {
         title: 'Intelligent Job Search Engine',
         category: 'AI · Data Engineering · NLP',
-        description: 'Moteur intelligent de recherche d\'offres d\'emploi combinant scraping automatisé, nettoyage des données, génération d\'embeddings et recherche sémantique par similarité vectorielle — la recherche se fait par signification et non uniquement par mots-clés.',
-        flow: 'Selenium Scraper → Nettoyage/Structuration → PostgreSQL + pgvector → Sentence Transformers → FastAPI → Recherche sémantique',
+        description: 'Intelligent job search engine combining automated scraping, data cleaning, embedding generation and semantic search via vector similarity — search is by meaning, not just keywords.',
+        flow: 'Selenium Scraper → Cleaning/Structuring → PostgreSQL + pgvector → Sentence Transformers → FastAPI → Semantic search',
         features: [
-          'Collecte automatisée des offres d\'emploi (Selenium)',
-          'Nettoyage et structuration des données',
-          'Génération d\'embeddings avec Sentence Transformers',
-          'Recherche sémantique basée sur la similarité vectorielle (pgvector)',
-          'API de recherche exposée avec FastAPI'
+          'Automated job posting collection (Selenium)',
+          'Data cleaning and structuring',
+          'Embedding generation with Sentence Transformers',
+          'Semantic search based on vector similarity (pgvector)',
+          'Search API exposed with FastAPI'
         ],
         tags: ['Python', 'Selenium', 'Sentence Transformers', 'PostgreSQL', 'pgvector', 'FastAPI'],
         skills: 'NLP · Semantic Search · Data Engineering · Vector Databases',
@@ -394,14 +394,14 @@ document.addEventListener('DOMContentLoaded', () => {
       'otto-recommender': {
         title: 'OTTO Recommender System',
         category: 'Deep Learning · Recommendation Systems',
-        description: 'Système de recommandation de produits basé sur les données comportementales des utilisateurs, avec analyse des séquences d\'achats et modélisation séquentielle LSTM.',
-        flow: 'Dataset OTTO → Préparation des sessions → Modèle LSTM → Prédiction du prochain item → Évaluation',
+        description: 'Product recommendation system based on user behavioral data, with purchase sequence analysis and sequential LSTM modeling.',
+        flow: 'OTTO Dataset → Session preparation → LSTM model → Next-item prediction → Evaluation',
         features: [
-          'Analyse des séquences de comportement utilisateur',
-          'Préparation des données utilisateurs et produits',
-          'Modélisation séquentielle avec LSTM',
-          'Étude d\'une architecture hybride pour améliorer les recommandations',
-          'Évaluation des performances du modèle'
+          'Analysis of user behavior sequences',
+          'User and product data preparation',
+          'Sequential modeling with LSTM',
+          'Study of a hybrid architecture to improve recommendations',
+          'Model performance evaluation'
         ],
         tags: ['Python', 'LSTM', 'Deep Learning', 'Recommendation Systems'],
         skills: 'Deep Learning · Recommender Systems · Sequence Modeling',
@@ -411,15 +411,15 @@ document.addEventListener('DOMContentLoaded', () => {
       'mm-ctr-competition': {
         title: 'WWW 2025 MM-CTR Competition',
         category: 'Multimodal AI · Deep Learning',
-        description: 'Participation à une compétition de prédiction du CTR (Click-Through Rate) dans un contexte de recommandation multimodale : analyse des modalités disponibles, conception d\'une architecture hybride et optimisation des performances.',
-        flow: 'Dataset multimodal → Analyse/Feature Prep → Architecture hybride → Prédiction CTR → Évaluation',
+        description: 'Participation in a CTR (Click-Through Rate) prediction competition in a multimodal recommendation context: analysis of available modalities, hybrid architecture design and performance optimization.',
+        flow: 'Multimodal dataset → Analysis/Feature prep → Hybrid architecture → CTR prediction → Evaluation',
         features: [
-          'Analyse du dataset multimodal',
-          'Préparation des données',
-          'Exploration des modalités disponibles',
-          'Conception d\'une architecture hybride',
-          'Expérimentation et optimisation des performances',
-          'Évaluation des prédictions'
+          'Multimodal dataset analysis',
+          'Data preparation',
+          'Exploration of available modalities',
+          'Hybrid architecture design',
+          'Experimentation and performance optimization',
+          'Prediction evaluation'
         ],
         tags: ['Python', 'Kaggle', 'Deep Learning', 'Multimodal AI'],
         skills: 'Multimodal AI · CTR Prediction · Deep Learning',
